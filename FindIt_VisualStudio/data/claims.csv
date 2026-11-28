@@ -1,0 +1,6 @@
+claimId|foundItemId|lostItemId|claimant|submittedDate|status|decisionNote|claimantAnswers|handoverDate
+1|113|114|Omar Farooq|2026-11-02|APPROVED|Details matched the private notes|Red tag saying Hostel 4|2026-11-03
+2|111|0|Nadia Hussain|2026-11-13|REJECTED|Details did not match|Has a photo inside|
+3|106|101|Ayesha Khan|2026-11-21|PENDING||Small cut inside the flap and my library card inside|
+4|106|0|Usman Tariq|2026-11-22|PENDING||Black wallet with some cash|
+5|109|103|Sara Malik|2026-11-22|PENDING||Red panda keychain and chemistry notes|

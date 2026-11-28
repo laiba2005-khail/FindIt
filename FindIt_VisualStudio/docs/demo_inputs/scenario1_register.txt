@@ -1,0 +1,91 @@
+1
+Wallet
+1
+Black
+Black leather wallet with card holder
+3
+
+Ayesha Khan
+1
+Laptop Charger
+2
+White
+White USB-C charger with cable
+2
+2026-11-18
+Bilal Ahmed
+1
+Backpack
+7
+Blue
+Navy blue backpack with laptop compartment
+4
+2026-11-15
+Sara Malik
+1
+Water Bottle
+8
+Green
+Green steel water bottle
+7
+2026-11-04
+Hamza Ali
+1
+Smartphone
+2
+Black
+Black smartphone with cracked case
+6
+2026-11-19
+Zainab Riaz
+2
+Leather Wallet
+1
+Black
+Black leather wallet found on a table
+3
+2026-11-20
+Imran Shah
+Small cut inside the flap
+2
+USB-C Charger
+2
+White
+White USB-C laptop charger with cable
+2
+2026-11-19
+Imran Shah
+Coffee stain on the cable
+2
+Water Bottle
+8
+Green
+Green stainless steel bottle with dented base
+7
+2026-11-05
+Kamran Butt
+Mountain sticker on the lid
+2
+Umbrella
+8
+Red
+Red folding umbrella
+10
+2026-10-20
+Kamran Butt
+Wooden handle with initials RA
+2
+Backpack
+7
+Navy Blue
+Navy backpack with laptop sleeve
+5
+2026-11-16
+Hina Saeed
+Red panda keychain
+7
+admin123
+1
+8
+1
+18

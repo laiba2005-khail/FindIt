@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{8BD5C579-47E6-5291-8E60-AE6DCDBFA74B}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{52CD4BF2-26CF-5F29-AB38-C1C9F52ABB96}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx</Extensions>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{FC7A9069-352B-55E5-8108-CD499F1A4D36}</UniqueIdentifier>
+      <Extensions>csv</Extensions>
+    </Filter>
+    <Filter Include="Docs and Scripts">
+      <UniqueIdentifier>{CDB5ECFA-17B9-5B34-926E-84010678EF3E}</UniqueIdentifier>
+      <Extensions>md;bat</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\src\DataStructures.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\src\CampusGraph.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\src\Services.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\src\Application.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\src\DataStructures.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\src\CampusGraph.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\src\Services.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\src\Application.h"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\README.md"><Filter>Docs and Scripts</Filter></None>
+    <None Include="..\HOW_TO_RUN.md"><Filter>Docs and Scripts</Filter></None>
+    <None Include="..\run_findit.bat"><Filter>Docs and Scripts</Filter></None>
+    <None Include="..\data\items.csv"><Filter>Data</Filter></None>
+    <None Include="..\data\claims.csv"><Filter>Data</Filter></None>
+    <None Include="..\data\private_details.csv"><Filter>Data</Filter></None>
+    <None Include="..\data\history.csv"><Filter>Data</Filter></None>
+  </ItemGroup>
+</Project>

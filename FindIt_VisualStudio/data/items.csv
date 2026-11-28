@@ -1,0 +1,15 @@
+id|type|name|category|colour|description|location|date|status|reporter
+101|LOST|Wallet|Personal Belongings|Black|Black leather wallet with a card holder|Cafeteria|2026-11-20|MATCH_FOUND|Ayesha Khan
+102|LOST|Laptop Charger|Electronics|White|White USB-C laptop charger 65W with cable|Library|2026-11-18|LOST|Bilal Ahmed
+103|LOST|Backpack|Bags|Blue|Navy blue backpack with laptop compartment|Academic Block A|2026-11-15|MATCH_FOUND|Sara Malik
+104|LOST|Water Bottle|Other|Green|Green steel water bottle|Sports Complex|2026-11-04|LOST|Hamza Ali
+105|LOST|Smartphone|Electronics|Black|Black smartphone with cracked case|Parking Area|2026-11-19|LOST|Zainab Riaz
+106|FOUND|Leather Wallet|Personal Belongings|Black|Black leather wallet found on a table|Near Cafeteria|2026-11-20|CLAIM_PENDING|Imran Shah
+107|FOUND|USB-C Charger|Electronics|White|White 65W USB-C laptop charger with cable|Library|2026-11-19|FOUND|Imran Shah
+108|FOUND|Water Bottle|Other|Green|Green stainless steel bottle with dented base|Sports Complex|2026-11-05|FOUND|Kamran Butt
+109|FOUND|Backpack|Bags|Navy Blue|Navy backpack with laptop sleeve|Academic Block B|2026-11-16|CLAIM_PENDING|Hina Saeed
+110|FOUND|Umbrella|Other|Red|Red folding umbrella|Auditorium|2026-10-20|FOUND|Kamran Butt
+111|FOUND|ID Card Holder|Documents & Cards|Blue|Blue university card holder|Main Gate|2026-11-12|IN_CUSTODY|Hina Saeed
+112|FOUND|Scientific Calculator|Books & Stationery|Black|Black scientific calculator|Laboratory|2026-11-22|FOUND|Imran Shah
+113|FOUND|Keys|Keys|Silver|Set of three keys on a ring|Student Center|2026-11-01|RETURNED|Kamran Butt
+114|LOST|Keys|Keys|Silver|Three silver keys on a ring|Student Center|2026-10-31|RECOVERED|Omar Farooq

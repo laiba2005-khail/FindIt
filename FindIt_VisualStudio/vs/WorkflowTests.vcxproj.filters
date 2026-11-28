@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{250A01DB-43D3-57A5-8E7A-9E4C99E76150}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{6BDE34EF-9611-50C1-8B32-2C0CDB48EEDA}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\src\DataStructures.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\src\CampusGraph.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\src\Services.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\src\Application.cpp"><Filter>Source Files</Filter></ClCompile>
+    <ClCompile Include="..\tests\workflow_tests.cpp"><Filter>Source Files</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\src\DataStructures.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\src\CampusGraph.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\src\Services.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\src\Application.h"><Filter>Header Files</Filter></ClInclude>
+    <ClInclude Include="..\tests\TestHarness.h"><Filter>Header Files</Filter></ClInclude>
+  </ItemGroup>
+</Project>

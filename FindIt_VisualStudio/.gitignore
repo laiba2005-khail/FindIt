@@ -1,0 +1,19 @@
+findit
+findit.exe
+findit_asan
+tests/structure_tests
+tests/matching_tests
+tests/graph_tests
+tests/workflow_tests
+*.o
+*.tmp
+data/rejected_records.log
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.ilk
+*.pdb
+*.vcxproj.user
