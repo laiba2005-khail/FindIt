@@ -114,11 +114,11 @@ under AddressSanitizer + UBSan with leak detection – no errors or leaks report
 
 
 
-## 16. Group member credits
+## 14. Group member credits
 | Member | Name | Main modules |
 |---|---|---|
-| Member 1 | [Name – to be added] | Item model, linked list, BST, registration & search |
-| Member 2 | [Name – to be added] | Claim queue, undo stack, ownership verification |
-| Member 3 | [Name – to be added] | Matching engine, heap, sorting, searching, benchmarking |
-| Member 4 | [Name – to be added] | Graph, BFS/DFS/Dijkstra, integration, file handling |
+| Member 1 | Laiba Khawajakhail | Item model, linked list, BST, registration & search |
+| Member 2 | Bisma Ameen | Claim queue, undo stack, ownership verification |
+| Member 3 | Amna Usman | Matching engine, heap, sorting, searching, benchmarking |
+| Member 4 | Ifrah Aftab| Graph, BFS/DFS/Dijkstra, integration, file handling |
 See `docs/group_division.md`.
