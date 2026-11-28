@@ -112,18 +112,7 @@ Dijkstra from Cafeteria to Library:  Cafeteria -> Academic Block A -> Library   
 `make test` runs 526 assertions in five suites (structures, matching, graph, workflow/persistence). The tests and the application were also run
 under AddressSanitizer + UBSan with leak detection – no errors or leaks reported. See `docs/testing.md` for exactly what was and was not verified.
 
-## 14. Limitations (honest list)
-* Console prototype: no real authentication (single PIN), no per-student login; the claimant name is typed text.
-* The undo stack is in memory only (cleared on restart); undo is refused if the record was changed afterwards.
-* Matching is rule-based: colour/synonym tables are small, text comparison is keyword-based, and false positives are possible by design.
-* Locations are limited to the fixed campus map; the graph is not editable from the menu.
-* Item lookups in the heap by ID are O(n) (a position map would make updates O(log n)).
-* The ordinary BST is rebuilt balanced only when an insert goes deeper than ≈2·log₂n; it is not an AVL tree.
-* Tested with g++ 13 / Linux only; Windows/MSVC builds were not exercised. No Valgrind in the build environment (ASan/LSan used instead).
 
-## 15. Future improvements
-AVL tree index; per-user accounts and hashed PINs; editable campus map; fuzzy text similarity; email/WhatsApp notifications;
-expiry/disposal policy driven by a Min Heap on deadlines; GUI.
 
 ## 16. Group member credits
 | Member | Name | Main modules |
